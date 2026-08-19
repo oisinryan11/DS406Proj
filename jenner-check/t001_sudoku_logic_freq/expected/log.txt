@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Sudoku
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote Sudoku (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sudoku_clean
+
+
+NOTE: Read 15 rows from sudoku.
+NOTE: Wrote sudoku_clean (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=sudoku_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: DATA logic_vs_time
+
+
+NOTE: Read 15 rows from sudoku_clean.
+NOTE: Wrote logic_vs_time (13 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=logic_vs_time
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC SGPLOT data=logic_vs_time
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+NOTE: PROC MEANS
+NOTE: Output dataset mean_times has 4 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SGPLOT data=mean_times
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg

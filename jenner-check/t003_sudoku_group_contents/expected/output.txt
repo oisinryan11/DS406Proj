@@ -1,0 +1,149 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.import
+Observations:  15
+Variables:     7
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  Before1   Char     10          
+  2  Correct   Char      3          
+  3  Logic     Char     12          
+  4  Mins      Char      4          
+  5  Seconds   Char      4          
+  6  Time2     Char      8          
+  7  Type      Char     10          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: data_oisin
+Observations:  14
+Variables:     10
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----
+  1  Before1    Char     10          
+  2  Correct    Char      3          
+  3  Logic      Char     12          
+  4  Mins       Char      4          
+  5  mins_num    Num      8          
+  6  Seconds    Char      4          
+  7  secs_num    Num      8          
+  8  Time2      Char      8          
+  9  time2_num   Num      8          
+ 10  Type       Char     10          
+
+-------------------------------------------------------------------------------
+
+                                 Preview of Cleaned Dataset for Question 1 (data_oisin)
+
+  Obs  Before1  Correct  time2_num
+    1  Yes      Yes            145
+    2  No       No             210
+    3  Yes      Yes            110
+    4  No       No             205
+    5  Yes      Yes            135
+    6  No       No             250
+    7  Yes      Yes            168
+    8  No       No             170
+    9  Yes      Yes            185
+   10  No       No             160
+
+... 4 more observations (showing 10 of 14)
+
+                                 Preview of Cleaned Dataset for Question 1 (data_oisin)
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: data_megan
+Observations:  15
+Variables:     10
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----
+  1  Before1    Char     10          
+  2  Correct    Char      3          
+  3  Logic      Char     12          
+  4  Mins       Char      4          
+  5  mins_num    Num      8          
+  6  Seconds    Char      4          
+  7  secs_num    Num      8          
+  8  Time2      Char      8          
+  9  time2_num   Num      8          
+ 10  Type       Char     10          
+
+-------------------------------------------------------------------------------
+
+                                 Preview of Cleaned Dataset for Question 2 (data_megan)
+
+  Obs     Type  Correct  time2_num
+    1  Numbers  Yes            145
+    2  Greek    No             210
+    3  Letters  Yes            110
+    4  Symbol   No             205
+    5  Numbers  Yes            135
+    6  Letters  Yes            100
+    7  Greek    No             250
+    8  Symbol   Yes            168
+    9  Numbers  No             170
+   10  Letters  Yes            185
+
+... 5 more observations (showing 10 of 15)
+
+                                 Preview of Cleaned Dataset for Question 2 (data_megan)
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: data_daniel
+Observations:  15
+Variables:     10
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----
+  1  Before1    Char     10          
+  2  Correct    Char      3          
+  3  Logic      Char     12          
+  4  Mins       Char      4          
+  5  mins_num    Num      8          
+  6  Seconds    Char      4          
+  7  secs_num    Num      8          
+  8  Time2      Char      8          
+  9  time2_num   Num      8          
+ 10  Type       Char     10          
+
+-------------------------------------------------------------------------------
+
+                                Preview of Cleaned Dataset for Question 3 (data_daniel)
+
+  Obs        Logic  Correct  time2_num
+    1  Yes          Yes            145
+    2  No           No             210
+    3  Indifferent  Yes            110
+    4  Yes          No             205
+    5  No           Yes            135
+    6  Yes          Yes            100
+    7  Indifferent  No             250
+    8  Yes          Yes            168
+    9  No           No             170
+   10  Indifferent  Yes            185
+
+... 5 more observations (showing 10 of 15)
+

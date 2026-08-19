@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sudoku_group_contents",
+  "source_file": "DS406_Group_Project.sas",
+  "source_blob_sha": "2c201e86653e6c3cdff49ff24a461ae18e934cfc",
+  "source_commit": "c1e020ebad19dfdef145c372774be0c695e225cc",
+  "notes": "Combined group script running three teammates' sub-analyses (data_oisin/data_megan/data_daniel) off one shared import: each cleans a different survey column (Before1/Type/Logic) against Correct, derives time2_num from Mins/Seconds when Time2 itself is missing, and reports via PROC CONTENTS + PROC PRINT. Original FILENAME/PROC IMPORT pointed at a local CSV path (/home/u64155860/ds406/Datasets/3SudokuCombined.csv) not present in the repo; replaced with a 15-row inline DATA step covering Before1/Type/Logic/Correct/Mins/Seconds/Time2, including one deliberately out-of-vocabulary Before1 value ('Maybe') to exercise the data_oisin branch's own filtering. All three teammates' cleaning, derivation, PROC CONTENTS, and PROC PRINT logic is unmodified from the original script."
+}

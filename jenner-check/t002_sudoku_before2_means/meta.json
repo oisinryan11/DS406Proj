@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sudoku_before2_means",
+  "source_file": "Project (1).sas",
+  "source_blob_sha": "83c62a0ce175e2d1cf7dd8779eaa140b1cb91dd0",
+  "source_commit": "c1e020ebad19dfdef145c372774be0c695e225cc",
+  "notes": "Before2-category analysis: standardizes Before2 into within/outside/no (dropping unrecognized values), PROC MEANS mean Time2 by Before2, PROC PRINT, PROC FREQ cross-tab into a dataset, PROC SGPLOT box plot and grouped bar chart. Original PROC IMPORT pointed at a local CSV path (/home/u64162398/ST662/3SudokuCombined.csv) not present in the repo; replaced with a 15-row inline DATA step matching the Before2/Time2/correct columns the script reads, including one deliberately out-of-vocabulary Before2 value to exercise the script's own 'else delete' branch. All cleaning, PROC MEANS/PRINT/FREQ/SGPLOT logic is unmodified from the original script."
+}
