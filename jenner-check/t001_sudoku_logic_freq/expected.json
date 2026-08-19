@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T06:57:10Z",
+  "_captured_run_id": "r_be4d2bd84e4a4137a1d321d626f25e19",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Sudoku (15 rows, 3 columns).",
+    "NOTE: Wrote sudoku_clean (15 rows, 3 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: Wrote logic_vs_time (13 rows, 4 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

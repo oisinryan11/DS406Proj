@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T06:58:51Z",
+  "_captured_run_id": "r_55da7061758043c5ad618e9b8e026159",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.import (15 rows, 7 columns).",
+    "NOTE: Wrote data_oisin (14 rows, 10 columns).",
+    "NOTE: Wrote data_megan (15 rows, 10 columns).",
+    "NOTE: Wrote data_daniel (15 rows, 10 columns).",
+    "NOTE: PROC CONTENTS completed: 15 observations, 7 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

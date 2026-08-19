@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sudoku_logic_freq",
+  "source_file": "Project.sas",
+  "source_blob_sha": "f772e86bc19f7c69856b1a1f8f1fabd5569f0e63",
+  "source_commit": "c1e020ebad19dfdef145c372774be0c695e225cc",
+  "notes": "Logic-puzzle enjoyment analysis: PROC FREQ (Logic, Logic*Correct with chi-square), PROC SQL count of 'NA' Time2 values, PROC SGPLOT scatter/box/bar, PROC MEANS. Original FILENAME/PROC IMPORT pointed at a local CSV path (/home/u64156068/ST662/3SudokuCombined (5).csv) not present in the repo; replaced with a 15-row inline DATA step matching the Logic/Correct/Time2 columns the script reads. Byte-identical to 'Puzzle Enjoyment' in the repo root. All cleaning, FREQ, SQL, and SGPLOT logic below the mock data step is unmodified from the original script."
+}

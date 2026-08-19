@@ -1,0 +1,45 @@
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+Logic          Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+Indifferent            4     26.67            4        26.67
+No                     5     33.33            9        60.00
+Yes                    6     40.00           15       100.00
+                                                   The FREQ Procedure
+
+Table of Logic by Correct
+
+Frequency
+Row Pct
+
+Logic       |        No |       Yes |      Total
+------------+-----------+-----------+-----------
+Indifferent |         2 |         2 |          4
+            |     50.00 |     50.00 |     100.00
+------------+-----------+-----------+-----------
+No          |         2 |         3 |          5
+            |     40.00 |     60.00 |     100.00
+------------+-----------+-----------+-----------
+Yes         |         2 |         4 |          6
+            |     33.33 |     66.67 |     100.00
+------------+-----------+-----------+-----------
+Total       |         6 |         9 |         15
+
+Statistics for Table of Logic by Correct
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 0.2778       0.8703
+Likelihood Ratio Chi-Square               2 0.2769       0.8707
+Mantel-Haenszel Chi-Square                1 0.2557       0.6131
+
+Phi Coefficient                      0.1361
+Contingency Coefficient              0.1348
+Cramer's V                           0.1361
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+NA_Count
+--------
+       2

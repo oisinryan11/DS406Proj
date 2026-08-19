@@ -1,0 +1,12 @@
+                                          Mean Time2 for Each Before2 Category
+
+Before2       Mean_Time
+         176.9285714286
+no       109.6666666667
+outside             222
+within              173
+
+                                          Mean Time2 for Each Before2 Category
+
+                                          Mean Time2 for Each Before2 Category
+
